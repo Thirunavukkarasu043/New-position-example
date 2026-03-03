@@ -1,0 +1,127 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+.overallCard {
+    background-color: #f5f5f5;
+    min-height: 550px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    box-shadow: 0px 0px 3px black;
+}
+.leftside {
+    background-color: lime;
+    height: 100%;
+    width: 320px;
+    position: relative;
+    right: 85px;
+    box-shadow: 0px 10px 10px black;
+}
+.rightside {
+    /* background-color: deepskyblue; */
+    height: 100%;
+    min-width: 60%;
+    position: relative;
+    right: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding-left: 30px;
+}
+.leftside img {
+    position: relative;
+    right: 60px;
+    top: 45px;
+    width: 350px;
+    height: 350px;
+}
+.leftside .smallContainer{
+    background-color: white;
+    width: 100%;
+    height: 86px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 15px;
+}
+.smallContainer .box {
+    width: 100%;
+    height: 80%;
+    box-shadow: 0px 0px 5px black;
+}
+.rightside button {
+    padding: 15px 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: tomato;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0px 0px 5px black;
+}
+.cost {
+    font-size: 70px;
+    color: red;
+    font-weight: normal;
+}
+.cost span {
+    font-size: 30px;
+    font-weight: 200;
+}
+
+/*--------------- Media Query --------------------*/
+@media only screen and (max-width: 930px) {
+    .container {
+        padding-top: 220px;
+    }
+    .overallCard {
+        position: relative;
+        flex-wrap: wrap;
+    }
+    .leftside {
+        position: absolute;
+        top: -200px;
+        right: unset;
+        height: fit-content;
+    }
+     .rightside {
+        position: unset;
+        padding-left: 0px;
+    }
+}
+@media only screen and (min-width: 450px) and (max-width: 930px) {
+    .overallCard {
+        width: 450px;
+        padding-top: 320px;
+    }
+}
+
+@media only screen and (max-width:450px) {
+    .overallCard {
+        padding-top: 250px;
+    }
+    .leftside {
+        width: 275px;
+    }
+    .leftside img {
+        right: 30px;
+        width: 280px;
+        height: 280px;
+    }
+}
